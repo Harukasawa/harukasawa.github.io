@@ -7,7 +7,102 @@
     <link rel="icon" href="./sakura.svg" />
     <script type="module" crossorigin src="./assets/index-BnGhSY0v.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DUVE64O4.css">
+  </head><!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SakuraHub · Halim — Cybersecurity & Digital Forensics</title>
+    <link rel="icon" href="./sakura.svg" />
+    <script type="module" crossorigin src="./assets/main-BFtGe7nc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-Du6mhdWu.css">
   </head>
+  <body id="home">
+    <header>
+      <div class="wrap flex items-center justify-between gap-3 flex-wrap">
+        <a href="./index.html" class="flex items-center logo"
+          ><img src="./sakura.svg" width="36" alt="" />Sakura<span>Hub</span></a
+        >
+        <nav class="flex items-center justify-center gap-6 sm:gap-9">
+          <a href="./index.html">Beranda</a><a href="./lab.html">Lab SOC</a
+          ><a href="./catatan.html">Catatan</a
+          ><a href="./tentang.html">Tentang</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="pill"
+            ><i data-lucide="palette"></i
+            ><select id="mode" aria-label="Tema tampilan">
+              <option value="auto">Otomatis</option>
+              <option value="morning">Pagi</option>
+              <option value="afternoon">Sore</option>
+              <option value="night">Malam</option>
+            </select></label
+          >
+          <button id="openTerminal" class="primary" aria-label="Buka terminal">
+            <i data-lucide="square-terminal"></i
+            ><span class="hidden sm:inline">Terminal</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <img
+          id="banner"
+          width="2172"
+          height="724"
+          alt="Hi, I’m Halim! Cybersecurity & Digital Forensics"
+          fetchpriority="high"
+        /><canvas aria-hidden="true"></canvas>
+        <button id="assistant" aria-label="Sapa Sakura">
+          <i data-lucide="message-circle"></i> Sapa Sakura
+        </button>
+        <button id="motion" aria-label="Jeda kelopak"></button>
+      </section>
+      <div class="welcome flex items-center justify-between gap-3 flex-wrap">
+        <div class="flex items-center gap-3">
+          <i data-lucide="sun" id="sun"></i
+          ><strong id="greet" lang="ja"></strong><span id="hello"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="clock-3"></i><time></time> WIB
+        </div>
+      </div>
+      <section class="intro">
+        <h1>Selamat datang di SakuraHub!</h1>
+        <p>
+          Saya Halim. Di sini saya berbagi cerita tentang dunia SOC dan forensik
+          digital. Mari mulai dari alat yang saya gunakan untuk menelusuri jejak
+          insiden.
+        </p>
+        <a class="primary" href="./lab.html"
+          >Jelajahi Lab SOC <i data-lucide="arrow-right"></i
+        ></a>
+      </section>
+      <footer class="flex items-center justify-between gap-3">
+        <span>🌸　訪問ありがとうございます！</span
+        ><a href="#home">Kembali ke atas ↑</a>
+      </footer>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+      <h2 id="title"></h2>
+      <div id="detail"></div>
+      <form hidden>
+        <pre aria-live="polite"></pre>
+        <label class="flex gap-2"
+          >halim ~$
+          <input
+            aria-label="Perintah terminal"
+            autocomplete="off"
+            maxlength="60"
+            placeholder="help"
+        /></label>
+      </form>
+    </dialog>
+  </body>
+</html>
+
   <body id="home">
     <header>
       <div class="wrap flex items-center justify-between gap-3 flex-wrap">
