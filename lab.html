@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lab · SakuraHub · Halim — Cybersecurity & Digital Forensics</title>
+    <link rel="icon" href="./sakura.svg" />
+    <script type="module" crossorigin src="./assets/main-BFtGe7nc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-Du6mhdWu.css">
+  </head>
+  <body id="home">
+    <header>
+      <div class="wrap flex items-center justify-between gap-3 flex-wrap">
+        <a href="./index.html" class="flex items-center logo"
+          ><img src="./sakura.svg" width="36" alt="" />Sakura<span>Hub</span></a
+        >
+        <nav class="flex items-center justify-center gap-6 sm:gap-9">
+          <a href="./index.html">Beranda</a><a href="./lab.html">Lab SOC</a
+          ><a href="./catatan.html">Catatan</a
+          ><a href="./tentang.html">Tentang</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="pill"
+            ><i data-lucide="palette"></i
+            ><select id="mode" aria-label="Tema tampilan">
+              <option value="auto">Otomatis</option>
+              <option value="morning">Pagi</option>
+              <option value="afternoon">Sore</option>
+              <option value="night">Malam</option>
+            </select></label
+          >
+          <button id="openTerminal" class="primary" aria-label="Buka terminal">
+            <i data-lucide="square-terminal"></i
+            ><span class="hidden sm:inline">Terminal</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section>
+        <small class="eyebrow">01　/　LAB SOC</small>
+        <h1>Peralatan SOC &amp; forensik</h1>
+        <p class="lead">
+          Berikut beberapa alat yang saya gunakan untuk memeriksa berkas,
+          meninjau peringatan keamanan, dan membaca lalu lintas jaringan. Pilih
+          kartu untuk melihat contoh investigasi.
+        </p>
+        <div class="grid md:grid-cols-2 gap-5">
+          <button class="card" data-topic="vt">
+            <img src="./virustotal.gif" alt="Chibi memeriksa berkas" /><span
+              ><small>THREAT INTELLIGENCE</small><b>VirusTotal</b>Cek reputasi
+              berkas melalui hash.<em
+                >Lihat contoh <i data-lucide="arrow-right"></i></em
+            ></span>
+          </button>
+          <button class="card" data-topic="qr">
+            <img src="./qradar.gif" alt="Chibi memantau radar" /><span
+              ><small>SECURITY MONITORING</small><b>IBM QRadar</b>Telusuri
+              pemicu sebuah offense.<em
+                >Lihat contoh <i data-lucide="arrow-right"></i></em
+            ></span>
+          </button>
+          <button class="card wide" data-topic="http">
+            <i data-lucide="activity"></i
+            ><span
+              ><small>NETWORK FORENSICS</small><b>Wireshark</b>Bandingkan pola
+              permintaan HTTP dengan ukuran respons.<em
+                >Lihat contoh →</em
+              ></span
+            >
+          </button>
+        </div>
+      </section>
+      <footer class="flex items-center justify-between gap-3">
+        <span>🌸　訪問ありがとうございます！</span
+        ><a href="#home">Kembali ke atas ↑</a>
+      </footer>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+      <h2 id="title"></h2>
+      <div id="detail"></div>
+      <form hidden>
+        <pre aria-live="polite"></pre>
+        <label class="flex gap-2"
+          >halim ~$
+          <input
+            aria-label="Perintah terminal"
+            autocomplete="off"
+            maxlength="60"
+            placeholder="help"
+        /></label>
+      </form>
+    </dialog>
+  </body>
+</html>
