@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SakuraHub · Halim — Cybersecurity & Digital Forensics</title>
+    <link rel="icon" href="./sakura.svg" />
+    <script type="module" crossorigin src="./assets/index-BnGhSY0v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DUVE64O4.css">
+  </head>
+  <body id="home">
+    <header>
+      <div class="wrap flex items-center justify-between gap-3 flex-wrap">
+        <a href="#home" class="flex items-center logo"
+          ><img src="./sakura.svg" width="36" alt="" />Sakura<span>Hub</span></a
+        >
+        <nav class="flex items-center justify-center gap-6 sm:gap-9">
+          <a href="#home">Beranda</a><a href="#lab">Lab SOC</a
+          ><a href="#notes">Catatan</a><a href="#about">Tentang</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <label class="pill"
+            ><i data-lucide="palette"></i
+            ><select id="mode" aria-label="Tema tampilan">
+              <option value="auto">Otomatis</option>
+              <option value="morning">Pagi</option>
+              <option value="afternoon">Sore</option>
+              <option value="night">Malam</option>
+            </select></label
+          >
+          <button id="openTerminal" class="primary" aria-label="Buka terminal">
+            <i data-lucide="square-terminal"></i
+            ><span class="hidden sm:inline">Terminal</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <img
+          id="banner"
+          width="2172"
+          height="724"
+          alt="Hi, I’m Halim! Cybersecurity & Digital Forensics"
+          fetchpriority="high"
+        /><canvas aria-hidden="true"></canvas>
+        <button id="assistant" aria-label="Sapa Sakura">
+          <i data-lucide="message-circle"></i> Sapa Sakura
+        </button>
+        <button id="motion" aria-label="Jeda kelopak"></button>
+      </section>
+      <div class="welcome flex items-center justify-between gap-3 flex-wrap">
+        <div class="flex items-center gap-3">
+          <i data-lucide="sun" id="sun"></i
+          ><strong id="greet" lang="ja"></strong><span id="hello"></span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i data-lucide="clock-3"></i><time></time> WIB
+        </div>
+      </div>
+      <section id="lab">
+        <h2><i data-lucide="headphones"></i> Chibi SOC Lab</h2>
+        <div class="grid md:grid-cols-2 gap-5">
+          <button class="card" data-topic="vt">
+            <img src="./virustotal.gif" alt="Chibi memeriksa berkas" /><span
+              ><small>THREAT INTELLIGENCE</small><b>VirusTotal</b>Cek reputasi
+              berkas melalui hash.<em
+                >Lihat contoh <i data-lucide="arrow-right"></i></em
+            ></span>
+          </button>
+          <button class="card" data-topic="qr">
+            <img src="./qradar.gif" alt="Chibi memantau radar" /><span
+              ><small>SECURITY MONITORING</small><b>IBM QRadar</b>Telusuri
+              pemicu sebuah offense.<em
+                >Lihat contoh <i data-lucide="arrow-right"></i></em
+            ></span>
+          </button>
+        </div>
+      </section>
+      <div class="grid md:grid-cols-[1.4fr_1fr] gap-7">
+        <section id="notes">
+          <h2><i data-lucide="notebook-pen"></i> Catatan investigasi</h2>
+          <div class="panel">
+            <button data-topic="http">
+              <i data-lucide="activity"></i>Ketika semua respons HTTP bernilai
+              200<i data-lucide="chevron-right"></i>
+            </button>
+            <button data-topic="trust">
+              <i data-lucide="shield-check"></i>Zero Trust dan perpindahan
+              akses<i data-lucide="chevron-right"></i>
+            </button>
+            <button data-topic="time">
+              <i data-lucide="history"></i>Menyusun kronologi dari dua log<i
+                data-lucide="chevron-right"
+              ></i>
+            </button>
+          </div>
+        </section>
+        <section id="about">
+          <h2><i data-lucide="user-round"></i> Tentang Halim</h2>
+          <div class="panel p-5">
+            Saya mendalami informatika, keamanan siber, dan forensik digital.
+            Saya senang menelusuri jejak insiden dari paket jaringan hingga log
+            aplikasi.
+            <div class="flex flex-wrap gap-2 mt-4" id="skills"></div>
+          </div>
+        </section>
+      </div>
+      <footer class="flex items-center justify-between gap-3">
+        <span>🌸　訪問ありがとうございます！</span
+        ><a href="#home">Kembali ke atas ↑</a>
+      </footer>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+      <h2 id="title"></h2>
+      <div id="detail"></div>
+      <form hidden>
+        <pre aria-live="polite"></pre>
+        <label class="flex gap-2"
+          >halim ~$
+          <input
+            aria-label="Perintah terminal"
+            autocomplete="off"
+            maxlength="60"
+            placeholder="help"
+        /></label>
+      </form>
+    </dialog>
+  </body>
+</html>
